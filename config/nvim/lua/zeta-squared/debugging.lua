@@ -146,6 +146,7 @@ vim.keymap.set('n', '<leader>dg', dap.run_to_cursor)
 vim.keymap.set('n', '<leader>dr', dap.restart)
 vim.keymap.set('n', '<leader>dq', dap.terminate)
 vim.keymap.set('n', '<leader>dt', function() dapview.toggle(true) end)
+vim.keymap.set('n', '<leader>dw', ':DapViewWatch<CR>')
 
 vim.keymap.set('n', '<F2>', dap.step_out)
 vim.keymap.set('n', '<F3>', dap.step_over)
