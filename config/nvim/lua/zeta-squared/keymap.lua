@@ -1,6 +1,6 @@
 -- Keymaps to open new split/tab and view the current buffer.
-vim.keymap.set({'n', 'v'}, '<leader>ws', ':sp<CR>')
-vim.keymap.set({'n', 'v'}, '<leader>wv', ':vs<CR>')
+vim.keymap.set({'n', 'v'}, '<C-h>', ':sp<CR>')
+vim.keymap.set({'n', 'v'}, '<C-s>', ':vs<CR>')
 vim.keymap.set({'n', 'v'}, '<leader>wt', ':$tab split<CR>')
 
 -- Keymaps for yanking to, and pasting from, clipboard.
